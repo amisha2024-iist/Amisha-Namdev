@@ -1,0 +1,6 @@
+{
+  "name": "The Royal Table",
+  "description": "A 90s-styled royal culinary stewardship operating system for managing daily provisions, kitchen requisitions, and budget verdicts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
